@@ -9,6 +9,8 @@ publishDate: 2026-11-28T10:21:01+08:00
 draft: false
 featured: false
 tags: [地方選舉, 公民投票, 能源政策]
+series: "2026 核電公投"
+seriesOrder: 1
 sources:
   - title: "地方選舉與全國性公投常見問答"
     url: "https://info.cec.gov.tw/vote2026/question/"
