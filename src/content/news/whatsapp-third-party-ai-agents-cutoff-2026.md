@@ -1,15 +1,25 @@
 ---
-title: "WhatsApp 今起在多數國家切斷第三方 AI 代理，只有歐洲、巴西、土耳其例外"
-description: "Meta 依 WhatsApp Business 條款中的 AI Providers 條款，12 月 14 日起把 Instinct 等通用型第三方 AI 代理移出多數市場；英國 CMA 已在 12 月 9 日立案調查 Meta 是否濫用主導地位，同時考慮臨時措施。"
-whatHappened: "AI 新創 Instinct 執行長表示，其個人代理 12 月 14 日起將從歐洲、巴西、土耳其以外的 WhatsApp 下架；MediaPost 報導 Meta 證實會在同日前禁止所有通用型 AI 助理使用 WhatsApp Business API。"
-whyItMatters: "這等於 WhatsApp 上只剩 Meta 自家的 Meta AI 與 Muse 能當通用助理，第三方代理只能把用戶導到自家 App、RCS、Telegram 或 Signal；監管機關是否介入，會決定訊息平台能否成為 AI 代理的公開通路。"
-whatNext: "觀察英國 CMA 是否對 Meta 下達臨時措施、其他國家監管機關是否跟進，以及 Twin 等其他代理在 30 天期限後的去留。"
+title: "英國要求 WhatsApp 暫時開放第三方 AI 助理"
+description: "英國競爭及市場管理局要求 Meta 允許第三方通用 AI 助理向英國 +44 號碼傳訊。命令已生效，但不代表調查結案，也不改變台灣適用的規則。"
+whatHappened: "英國競爭及市場管理局 12 月 14 日對 Meta 下達臨時命令，要求 WhatsApp Business 平台允許第三方通用 AI 助理向英國 +44 號碼傳訊。"
+whyItMatters: "命令不只要求保留傳訊管道，也要求條款與費用不得比 12 月 8 日適用於平台上其他企業的條件更差。這讓英國用戶在調查期間保有選擇。"
+whatNext: "看 Meta 是否在五個工作天內修訂條款，以及 Instinct 等業者是否確認英國服務持續或恢復。"
 category: "產品與生態"
 publishDate: 2026-12-14T09:06:06+08:00
+updatedDate: 2026-12-15T10:36:24+08:00
+updateNote: "補上英國 CMA 正式下達的臨時命令、適用號碼及修約期限，並釐清 12 月 14 日並非全球統一下架日。"
 draft: false
 featured: false
 tags: [WhatsApp, Meta, AI 代理, Muse, 反壟斷, CMA]
 sources:
+  - title: "Interim Directions made under Section 35 of the Competition Act 1998"
+    url: "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf"
+    publisher: "Competition and Markets Authority"
+    publishedAt: 2026-12-14
+  - title: "CMA orders Meta to allow rival AI agents access to WhatsApp"
+    url: "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+    publisher: "Competition and Markets Authority"
+    publishedAt: 2026-12-14
   - title: "Meta Terms for WhatsApp Business Platform（第 4.7 條 AI Providers）"
     url: "https://www.whatsapp.com/legal/meta-terms-whatsapp-business"
     publisher: "WhatsApp"
@@ -24,38 +34,22 @@ sources:
     url: "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
     publisher: "TechCrunch"
     publishedAt: 2026-12-10
-  - title: "Meta To Ban Third-Party AI Agents From WhatsApp Business API"
-    url: "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"
-    publisher: "MediaPost"
-    publishedAt: 2026-12-11
 ---
 
-**結論先說：從今天（12 月 14 日）起，在歐洲、巴西、土耳其以外的多數國家，Instinct 這類通用型第三方 AI 代理不能再透過 WhatsApp Business API 服務用戶；規則本身今年 1 月就已生效，這次是延伸到「AI 代理」。企業用 AI 回覆自家客戶不受影響，英國競爭主管機關則已立案調查。**
+**結論先說：英國競爭及市場管理局（CMA）已下令，WhatsApp 必須暫時允許第三方通用 AI 助理向英國 +44 號碼傳訊。命令從英國時間 12 月 14 日 17:30（台灣時間 15 日凌晨 1:30）生效；這不是違法認定，也不改變台灣適用的規則。**
 
-## 規則早就寫在條款裡，這次輪到 AI 代理
+## Meta 有五個工作天修約，但不能等到修完才放行
 
-依 [Meta 的 WhatsApp Business 平台條款](https://www.whatsapp.com/legal/meta-terms-whatsapp-business)第 4.7 條，大型語言模型、生成式 AI 平台、通用型 AI 助理等「AI Providers」，若 AI 是主要（而非附帶）提供的功能，嚴格禁止直接或間接使用 WhatsApp Business 平台來提供這些技術；但條款也寫明，企業仍可委託 AI 業者當作服務供應商，並在部分國家例外開放。
+依 [CMA 簽署的命令](https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf#page=1)第 2 至 4 段，第三方通用 AI 助理向 +44 號碼傳訊時，適用的條件與費用不能比 12 月 8 日平台上其他企業的條件更差。這不是一律免費，而是不能因為第三方業者提供通用 AI 助理，就給它更差的條件。
 
-[Meta 開發者文件](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers)說明，這項條款在 2026 年 1 月 15 日生效，之後 AI Providers 只能在「Meta 依法必須允許」的地方提供通用型 AI 助理。
+Meta 必須在命令生效後五個工作天內修改 WhatsApp Business 平台條款。在改約前，Meta 也不得對上述傳訊執行第 4.7 條的限制。CMA [於 12 月 9 日立案](https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp)，調查 Meta 是否一面限制第三方服務，一面讓自家的 Meta AI 與 Muse 更容易使用；[12 月 14 日的公告](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp)明確說明，臨時措施不預判調查結果。
 
-[TechCrunch](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/) 報導，Instinct 執行長 Noah Shinn 表示，其個人代理 12 月 14 日起會從 WhatsApp 下架，歐洲、巴西、土耳其除外，因為當地監管機關已出手阻止 Meta 排除對手；另一家新創 Twin 的執行長也說，Meta 給了 Twin 30 天時間，關閉在全球多數地區的 WhatsApp 代理。[MediaPost](https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html) 報導，Meta 證實除了 Instinct，也會在 12 月 14 日前禁止所有通用型 AI 助理使用 WhatsApp Business API。
+## 12 月 14 日是 Instinct 公布的日期，不是全球統一下架日
 
-## 英國 CMA 已立案，正考慮下令暫緩
+[Meta 開發者文件](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers)記載，通用 AI 助理的限制從 2026 年 1 月 15 日生效；事後各服務何時受到影響，不能只看條款生效日。[TechCrunch](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/) 引述 Instinct 執行長說，其服務預計從 12 月 14 日起退出多數市場的 WhatsApp。這是該業者對自家服務的說法，不是 Meta 公布的全球統一停用時間。
 
-依[英國競爭及市場管理局（CMA）新聞稿](https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp)，CMA 12 月 9 日依 1998 年《競爭法》立案，調查 Meta 是否濫用主導地位：一方面阻止第三方 AI 代理透過 WhatsApp 接觸用戶，另一方面讓自家代理 Muse 在 WhatsApp 上容易取得、位置顯眼。
+Meta 的文件逐一列出可傳送服務訊息的市場，包括巴西、土耳其與歐洲經濟區各國，不能簡寫成「全歐洲都例外」。英國此次有獨立的臨時命令，台灣號碼則不在這道命令的範圍內。[WhatsApp Business 條款](https://www.whatsapp.com/legal/meta-terms-whatsapp-business)也區分了「把通用 AI 助理當作主要服務」與「企業請 AI 業者協助處理自家客服」。
 
-CMA 也已告知 Meta，傾向在調查期間採取臨時措施，阻止 Meta 限制第三方代理存取 WhatsApp；但目前尚未認定 Meta 違法，CMA 會先聽取 Meta 說明與受影響業者的證據，再決定是否實施臨時措施。
+## 英國已下令，個別助理是否恢復仍要看業者公告
 
-## 對台灣使用者：Muse 已在台灣上線
-
-TechCrunch 報導，Meta 自家的 AI 代理 Muse 已在歐盟、巴西、澳洲、南韓、台灣與多個中東國家推出。台灣不在這次的例外名單內，所以在台灣透過 WhatsApp 使用第三方通用型 AI 代理的人，今天起會受影響；Instinct 表示用戶可改用其 Android App、iOS 測試版，或 Telegram、Signal 等管道。
-
-## 我們的判斷：訊息平台正在變成 AI 代理的閘門
-
-以下是作者推論。這次的變化不在條款文字，而在執行範圍：從 ChatGPT 這類聊天機器人，延伸到能幫人訂位、處理事務的個人代理。歐洲、巴西、土耳其能例外，是因為監管機關先出手，說明訊息平台要不要開放給對手的 AI，目前主要由監管決定，而不是市場。台灣主流通訊軟體是 LINE，WhatsApp 的直接影響有限，但同樣的問題，未來可能出現在任何掌握大量用戶的通訊平台上。
-
-## 接下來看什麼
-
-- 英國 CMA 是否在調查期間對 Meta 下達臨時措施。
-- 其他國家的競爭主管機關是否跟進。
-- Twin 等其他代理在 30 天期限屆滿後的去留。
+對靠 WhatsApp 接觸用戶的 AI 業者而言，命令保住的是一條傳訊管道，而不是替每家服務發出恢復通知。接下來可分開看兩件事：Meta 修訂後的條款與費用，以及個別業者對 +44 用戶的服務公告。在公告或實際服務狀態確認前，不能把「已下令」寫成「所有助理都已恢復」。
