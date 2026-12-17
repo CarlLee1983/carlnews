@@ -9,6 +9,8 @@ publishDate: 2026-11-27T10:20:19+08:00
 draft: false
 featured: false
 tags: [TSMC, 半導體, 美國設廠]
+series: 台積電德州設廠
+seriesOrder: 1
 sources:
   - title: "JETI J0055：案件進度"
     url: https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0055
@@ -32,6 +34,9 @@ sources:
 ---
 
 **結論先說：台積電把德州晶片園區推進到正式的租稅優惠審查，尚未宣布投資。** 德州財務主管機關 11 月 23 日公開子公司 TSMC Arizona Corporation 的申請，隔天公布建議文件。台積電向中央社確認已送件，仍在評估。台灣行政院副院長鄭麗君 11 月 26 日也說，政府將協助赴美投資業者和美方協商豁免及配額；這不代表德州案已拍板。
+
+> [!NOTE]
+> 這篇記錄 11 月申請階段。台積電已於 12 月 17 日[宣布德州 2 奈米廠計畫](/news/tsmc-texas-brazos-2nm-fab-2026/)。
 
 ## 申請文件的投資額還不能算成新增產能
 
