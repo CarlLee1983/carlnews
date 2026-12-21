@@ -78,3 +78,5 @@ sources:
 以直接客戶總部所在地計算，台灣這一季營收是 302.95 億美元，和[11 月補充資料](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm)相同。客戶總部、實際出貨和最終需求可能在不同地區。這個數字不能用來估計受查金額。
 
 華碩和仁寶在 12 月 6 日分別說明[伺服器營運與出貨正常](https://news.ustv.com.tw/companynews/274884)及[伺服器業務正常](https://news.ustv.com.tw/companynews/274885)。兩家公司談的是自身營運，沒有揭露輝達的審查對象。接下來可看三項原始資訊：輝達是否更新審查或提列損失、主管機關是否公布處分，以及台灣廠商是否在後續重訊揭露訂單或出貨變化。
+
+後續：[華碩暫停部分東南亞 AI 伺服器專案出貨](/news/asus-southeast-asia-ai-server-shipments-2026/)。
