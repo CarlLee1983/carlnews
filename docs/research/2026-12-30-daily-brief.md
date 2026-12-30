@@ -1,0 +1,6 @@
+# 2026-12-30 每日時事查核
+
+- Main dd90e174c2c355a4afd53d3a4dd60a84e28b833b，台帳 84 正式、0 草稿、佇列空、無 open PR。關鍵字三商家購、三友藥妝、宏塑、矽光子、124962、124969、15463、中小企業白皮書無既有命中；主來源 ledger NO MATCH。CarlStack 今日 MyData/Nu.Validator/OpenCode 已發布，避免重寫；Google、Citrix 已在快報，不再重複。
+- 三商家購直接原始重訊 https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?COMPANY_ID=2945&SEQ_NO=5&SPOKE_DATE=20261228&SPOKE_TIME=190455&firstin=true&step=1&stp=1 ，12/28 19:04:55。MoneyDJ 同全文及 iThome 12/29 https://www.ithome.com.tw/news/181744 核對。宏塑完整公司申報轉載 https://news.ustv.com.tw/companynews/278652 （12/24 事件，12/28 公告）及 iThome，未取得個別直接 MOPS 頁，明示來源。無共同攻擊、洩漏筆數或勒索證據。
+- 經濟部 https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124962 12/28 完整公告及 CNA https://www.cna.com.tw/news/afe/202612280092.aspx 。3.2 Tbps 研發，不等於出貨/量產；單通道 200G 驗測，2 億建置、九成項目，平均三週→一週、成本逾兩成為官方數字。2028–2031 目標非結果。
+- SME 原始 MOEA https://www.moea.gov.tw/Mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=124969 、中企署 https://www.sme.gov.tw/article-tw-2276-15471 、白皮書下載頁 https://www.sme.gov.tw/article-tw-2345-15463 、CNA https://www.cna.com.tw/news/afe/202612290116.aspx 。2025 統計 vs 2026 調查；未取得 PDF 第二篇 https://www.sme.gov.tw/files/15463/9E942BC0-F192-4234-ADCB-511CB5873495 （公開下載 403，未繞過）、不引用具體導入比例或樣本；修法草案未宣稱生效。
