@@ -1,0 +1,6 @@
+# 2026-12-31 每日時事查核
+
+- 24bf96af53daed242421abb6489b7987f79e185b 為基準 main，台帳 87 篇正式、0 草稿、佇列空、無 open PR。查主來源 URL、穩定 ID 124980／13378／603321、公司與主題，無既有命中。CarlStack 今日 Vite+、NIST、node-forge、PaperCut 及 KEV、和泰事件快報已交付；CarlNews 改選投資案、全球元件市場及台灣企業資安服務，未重寫同批漏洞或和泰新聞。
+- 經濟部 12/30 17:30 官方完整公告 https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124980；中央社 18:45 全文經濟日報轉載 https://money.udn.com/money/amp/story/7307/9971562。僑外投資用語依官方為「核備」，NVIDIA 15 億元商辦地上權及開發，不是晶圓廠、不是完工。緯創美國 1.5 億美元；鴻海美國機櫃實驗室/NPI 1.88 億美元，越南兩廠 1.17、1.14 億美元；對外投資 8 件約 13.88 億美元不可全部視為 AI 投資。
+- 集邦 12/30 完整公開研究新聞稿 https://www.trendforce.com/presscenter/news/20261230-13378.html、經濟日報 14:35 https://money.udn.com/money/story/5612/9970991 。首季合約價持平至季漲超過 30%、部分 ODM 高階存量不足兩週、部分筆電 ODM 採購年減 10–20%。需求量 -1%、產值 +10% 以上、伺服器出貨 +28–29% 均為 2027 年預測，不是實績；消費規格第二季轉跌有一月補庫疲弱的條件。市場調查未取得付費完整報告，不引用未公開方法或數字。
+- 台灣大 12/30 正式發表 https://corp.taiwanmobile.com/press-release/news/press_20261230_603321.html；中央社 https://www.cna.com.tw/news/afe/202612300188.aspx（15:54、22:47 更新）核對品牌、四團隊、第三季資安服務營收 +53% 年增為公司自述。11/6 公開收購公告 https://corp.taiwanmobile.com/press-release/news/press_20261106_945903.html 說條件成就及交易完成後持股 61.02%，不宣稱當天交易已完成；AI guardrail/檢測與 PQC 屬後續規劃，未宣稱已交付或實測防禦成效。無圖片，符合 schema 選填。
